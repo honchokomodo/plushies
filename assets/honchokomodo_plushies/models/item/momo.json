@@ -148,6 +148,62 @@
 			}
 		},
 		{
+			"name": "hair lower",
+			"from": [4, 4, 11],
+			"to": [12, 8, 12],
+			"rotation": {"angle": -2.5, "axis": "x", "origin": [8, 7, 11.5]},
+			"faces": {
+				"north": {"uv": [6.25, 12.5, 8.25, 13.5], "texture": "#0"},
+				"east": {"uv": [6, 12.5, 6.25, 13.5], "texture": "#0"},
+				"south": {"uv": [8.5, 12.5, 10.5, 13.5], "texture": "#0"},
+				"west": {"uv": [8.25, 12.5, 8.5, 13.5], "texture": "#0"},
+				"up": {"uv": [8.25, 12.5, 6.25, 12.25], "texture": "#0"},
+				"down": {"uv": [10.25, 12.25, 8.25, 12.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "hair lower inverted",
+			"from": [12, 8, 12],
+			"to": [4, 4, 11],
+			"rotation": {"angle": -2.5, "axis": "x", "origin": [8, 7, 11.5]},
+			"faces": {
+				"north": {"uv": [8.5, 13.5, 10.5, 12.5], "texture": "#0"},
+				"east": {"uv": [8.25, 13.5, 8.5, 12.5], "texture": "#0"},
+				"south": {"uv": [6.25, 13.5, 8.25, 12.5], "texture": "#0"},
+				"west": {"uv": [6, 13.5, 6.25, 12.5], "texture": "#0"},
+				"up": {"uv": [8.25, 12.25, 10.25, 12.5], "texture": "#0"},
+				"down": {"uv": [6.25, 12.5, 8.25, 12.25], "texture": "#0"}
+			}
+		},
+		{
+			"name": "hair lower layer",
+			"from": [3.75, 3.75, 10.75],
+			"to": [12.25, 8.25, 12.25],
+			"rotation": {"angle": -2.5, "axis": "x", "origin": [8, 7, 11.5]},
+			"faces": {
+				"north": {"uv": [10.75, 12.5, 12.75, 13.5], "texture": "#0"},
+				"east": {"uv": [10.5, 12.5, 10.75, 13.5], "texture": "#0"},
+				"south": {"uv": [13, 12.5, 15, 13.5], "texture": "#0"},
+				"west": {"uv": [12.75, 12.5, 13, 13.5], "texture": "#0"},
+				"up": {"uv": [12.75, 12.5, 10.75, 12.25], "texture": "#0"},
+				"down": {"uv": [14.75, 12.25, 12.75, 12.5], "texture": "#0"}
+			}
+		},
+		{
+			"name": "hair lower layer inverted",
+			"from": [12.25, 8.25, 12.25],
+			"to": [3.75, 3.75, 10.75],
+			"rotation": {"angle": -2.5, "axis": "x", "origin": [8, 7, 11.5]},
+			"faces": {
+				"north": {"uv": [13, 13.5, 15, 12.5], "texture": "#0"},
+				"east": {"uv": [12.75, 13.5, 13, 12.5], "texture": "#0"},
+				"south": {"uv": [10.75, 13.5, 12.75, 12.5], "texture": "#0"},
+				"west": {"uv": [10.5, 13.5, 10.75, 12.5], "texture": "#0"},
+				"up": {"uv": [12.75, 12.25, 14.75, 12.5], "texture": "#0"},
+				"down": {"uv": [10.75, 12.5, 12.75, 12.25], "texture": "#0"}
+			}
+		},
+		{
 			"name": "body",
 			"from": [5, 0, 5.5],
 			"to": [11, 8, 10.5],
@@ -405,6 +461,13 @@
 					"scope": 0,
 					"color": 0,
 					"children": [4, 5, 6, 7, 8, 9]
+				},
+				{
+					"name": "hair lower",
+					"origin": [8, 7, 11.5],
+					"scope": 0,
+					"color": 0,
+					"children": [10, 11, 12, 13]
 				}
 			]
 		},
@@ -413,35 +476,35 @@
 			"origin": [8, 3.5, 8],
 			"scope": 0,
 			"color": 0,
-			"children": [10, 11, 12]
+			"children": [14, 15, 16]
 		},
 		{
 			"name": "arm left",
 			"origin": [8, 8, 8],
 			"scope": 0,
 			"color": 0,
-			"children": [13, 14, 15]
+			"children": [17, 18, 19]
 		},
 		{
 			"name": "arm right",
 			"origin": [8, 8, 8],
 			"scope": 0,
 			"color": 0,
-			"children": [16, 17, 18]
+			"children": [20, 21, 22]
 		},
 		{
 			"name": "leg left",
 			"origin": [5.5, 1.5, 4],
 			"scope": 0,
 			"color": 0,
-			"children": [19, 20, 21]
+			"children": [23, 24, 25]
 		},
 		{
 			"name": "leg right",
 			"origin": [10.5, 1.5, 4],
 			"scope": 0,
 			"color": 0,
-			"children": [22, 23, 24]
+			"children": [26, 27, 28]
 		}
 	]
 }
